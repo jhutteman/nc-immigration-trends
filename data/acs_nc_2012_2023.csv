@@ -1,0 +1,749 @@
+year,section,label,estimate,margin_of_error,unit
+2012,HOUSEHOLDS BY TYPE,Households,3731325.0,14347.0,number
+2012,HOUSEHOLDS BY TYPE,Family households,66.3,0.3,percent
+2012,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,28.9,0.3,percent
+2012,HOUSEHOLDS BY TYPE,Married-couple family,48.1,0.3,percent
+2012,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,18.7,0.3,percent
+2012,HOUSEHOLDS BY TYPE,Average household size,2.55,0.01,number
+2012,HOUSEHOLDS BY TYPE,Average family size,3.12,0.02,number
+2012,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2550114.0,15371.0,number
+2012,SCHOOL ENROLLMENT,"Nursery school, preschool",5.7,0.2,percent
+2012,SCHOOL ENROLLMENT,Kindergarten,5.4,0.2,percent
+2012,SCHOOL ENROLLMENT,Elementary school (grades 1-8),40.1,0.4,percent
+2012,SCHOOL ENROLLMENT,High school (grades 9-12),20.1,0.3,percent
+2012,SCHOOL ENROLLMENT,College or graduate school,28.7,0.4,percent
+2012,EDUCATIONAL ATTAINMENT,Population 25 years and over,6489883.0,6226.0,number
+2012,EDUCATIONAL ATTAINMENT,Less than high school diploma,14.8,0.3,percent
+2012,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),27.1,0.3,percent
+2012,EDUCATIONAL ATTAINMENT,Some college or associate's degree,30.7,0.3,percent
+2012,EDUCATIONAL ATTAINMENT,Bachelor's degree,18.0,0.2,percent
+2012,EDUCATIONAL ATTAINMENT,Graduate or professional degree,9.3,0.2,percent
+2012,EDUCATIONAL ATTAINMENT,High school graduate or higher,85.2,0.3,percent
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9004001.0,15292.0,number
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.5,0.1,percent
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.5,0.1,percent
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,748072.0,15292.0,number
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,51.3,0.6,percent
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,48.7,0.6,percent
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,748072.0,15292.0,number
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,8.2,0.9,percent
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,40.3,1.6,percent
+2012,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,51.4,1.3,percent
+2012,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,748072.0,15292.0,number
+2012,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,11.0,0.7,percent
+2012,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,23.9,0.6,percent
+2012,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,6.2,0.7,percent
+2012,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.5,0.2,percent
+2012,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,56.3,1.1,percent
+2012,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.1,0.3,percent
+2012,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9140321.0,3011.0,number
+2012,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,88.9,0.2,percent
+2012,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,11.1,0.2,percent
+2012,EMPLOYMENT STATUS,Population 16 years and over,7720907.0,6128.0,number
+2012,EMPLOYMENT STATUS,Employed,55.3,0.3,percent
+2012,EMPLOYMENT STATUS,Unemployed,6.7,0.2,percent
+2012,OCCUPATION,Civilian employed population 16 years and over,4268510.0,22575.0,number
+2012,OCCUPATION,"Management, business, science, and arts occupations",35.6,0.3,percent
+2012,OCCUPATION,Service occupations,18.0,0.3,percent
+2012,OCCUPATION,Sales and office occupations,23.5,0.3,percent
+2012,OCCUPATION,"Natural resources, construction, and maintenance occupations",9.7,0.2,percent
+2012,OCCUPATION,"Production, transportation, and material moving occupations",13.2,0.3,percent
+2012,INDUSTRY,Civilian employed population 16 years and over,4268510.0,22575.0,number
+2012,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.6,0.1,percent
+2012,INDUSTRY,Construction,6.9,0.2,percent
+2012,INDUSTRY,Manufacturing,12.5,0.2,percent
+2012,INDUSTRY,Wholesale trade,2.7,0.1,percent
+2012,INDUSTRY,Retail trade,11.8,0.3,percent
+2012,INDUSTRY,"Transportation and warehousing, and utilities",4.2,0.2,percent
+2012,INDUSTRY,Information,1.8,0.1,percent
+2012,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",6.1,0.2,percent
+2012,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",9.9,0.2,percent
+2012,INDUSTRY,"Educational services, and health care and social assistance",23.7,0.4,percent
+2012,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",9.6,0.2,percent
+2012,INDUSTRY,Other services (except public administration),5.0,0.2,percent
+2012,INDUSTRY,Public administration,4.3,0.2,percent
+2012,HOUSING TENURE,Occupied housing units,3731325.0,14347.0,number
+2012,HOUSING TENURE,Owner-occupied housing units,65.4,0.4,percent
+2012,HOUSING TENURE,Renter-occupied housing units,34.6,0.4,percent
+2012,HOUSING TENURE,Average household size of owner-occupied unit,2.58,0.01,number
+2012,HOUSING TENURE,Average household size of renter-occupied unit,2.48,0.02,number
+2013,HOUSEHOLDS BY TYPE,Households,3757480.0,13443.0,number
+2013,HOUSEHOLDS BY TYPE,Family households,65.9,0.4,percent
+2013,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,27.9,0.3,percent
+2013,HOUSEHOLDS BY TYPE,Married-couple family,47.5,0.4,percent
+2013,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,17.9,0.3,percent
+2013,HOUSEHOLDS BY TYPE,Average household size,2.55,0.01,number
+2013,HOUSEHOLDS BY TYPE,Average family size,3.13,0.02,number
+2013,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2560742.0,15946.0,number
+2013,SCHOOL ENROLLMENT,"Nursery school, preschool",5.7,0.2,percent
+2013,SCHOOL ENROLLMENT,Kindergarten,5.5,0.2,percent
+2013,SCHOOL ENROLLMENT,Elementary school (grades 1-8),40.0,0.4,percent
+2013,SCHOOL ENROLLMENT,High school (grades 9-12),20.3,0.3,percent
+2013,SCHOOL ENROLLMENT,College or graduate school,28.6,0.4,percent
+2013,EDUCATIONAL ATTAINMENT,Population 25 years and over,6568110.0,7131.0,number
+2013,EDUCATIONAL ATTAINMENT,Less than high school diploma,14.3,0.3,percent
+2013,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),26.5,0.3,percent
+2013,EDUCATIONAL ATTAINMENT,Some college or associate's degree,30.8,0.3,percent
+2013,EDUCATIONAL ATTAINMENT,Bachelor's degree,18.4,0.3,percent
+2013,EDUCATIONAL ATTAINMENT,Graduate or professional degree,9.9,0.2,percent
+2013,EDUCATIONAL ATTAINMENT,High school graduate or higher,85.7,0.3,percent
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9098634.0,13204.0,number
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.4,0.1,percent
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.6,0.1,percent
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,749426.0,13204.0,number
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,52.2,0.7,percent
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,47.8,0.7,percent
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,749426.0,13204.0,number
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,11.4,0.9,percent
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,37.5,1.5,percent
+2013,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,51.1,1.6,percent
+2013,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,749426.0,13204.0,number
+2013,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,10.5,0.7,percent
+2013,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,24.4,0.8,percent
+2013,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,5.9,0.8,percent
+2013,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.5,0.2,percent
+2013,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,56.4,1.1,percent
+2013,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.3,0.3,percent
+2013,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9240578.0,3658.0,number
+2013,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,89.0,0.2,percent
+2013,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,11.0,0.2,percent
+2013,EMPLOYMENT STATUS,Population 16 years and over,7810152.0,7129.0,number
+2013,EMPLOYMENT STATUS,Employed,55.8,0.3,percent
+2013,EMPLOYMENT STATUS,Unemployed,6.0,0.1,percent
+2013,OCCUPATION,Civilian employed population 16 years and over,4355481.0,20357.0,number
+2013,OCCUPATION,"Management, business, science, and arts occupations",35.9,0.4,percent
+2013,OCCUPATION,Service occupations,18.4,0.4,percent
+2013,OCCUPATION,Sales and office occupations,23.5,0.4,percent
+2013,OCCUPATION,"Natural resources, construction, and maintenance occupations",9.1,0.3,percent
+2013,OCCUPATION,"Production, transportation, and material moving occupations",13.1,0.3,percent
+2013,INDUSTRY,Civilian employed population 16 years and over,4355481.0,20357.0,number
+2013,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.3,0.1,percent
+2013,INDUSTRY,Construction,6.5,0.2,percent
+2013,INDUSTRY,Manufacturing,12.5,0.3,percent
+2013,INDUSTRY,Wholesale trade,2.6,0.1,percent
+2013,INDUSTRY,Retail trade,11.8,0.3,percent
+2013,INDUSTRY,"Transportation and warehousing, and utilities",4.3,0.2,percent
+2013,INDUSTRY,Information,1.8,0.1,percent
+2013,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",6.3,0.2,percent
+2013,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",10.3,0.3,percent
+2013,INDUSTRY,"Educational services, and health care and social assistance",23.4,0.4,percent
+2013,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",9.8,0.3,percent
+2013,INDUSTRY,Other services (except public administration),5.0,0.2,percent
+2013,INDUSTRY,Public administration,4.4,0.2,percent
+2013,HOUSING TENURE,Occupied housing units,3757480.0,13443.0,number
+2013,HOUSING TENURE,Owner-occupied housing units,64.3,0.4,percent
+2013,HOUSING TENURE,Renter-occupied housing units,35.7,0.4,percent
+2013,HOUSING TENURE,Average household size of owner-occupied unit,2.59,0.01,number
+2013,HOUSING TENURE,Average household size of renter-occupied unit,2.49,0.02,number
+2014,HOUSEHOLDS BY TYPE,Households,3790620.0,14716.0,number
+2014,HOUSEHOLDS BY TYPE,Family households,65.7,0.4,percent
+2014,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,27.9,0.3,percent
+2014,HOUSEHOLDS BY TYPE,Married-couple family,47.6,0.4,percent
+2014,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,18.1,0.3,percent
+2014,HOUSEHOLDS BY TYPE,Average household size,2.56,0.01,number
+2014,HOUSEHOLDS BY TYPE,Average family size,3.15,0.02,number
+2014,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2556055.0,14377.0,number
+2014,SCHOOL ENROLLMENT,"Nursery school, preschool",5.7,0.2,percent
+2014,SCHOOL ENROLLMENT,Kindergarten,5.1,0.3,percent
+2014,SCHOOL ENROLLMENT,Elementary school (grades 1-8),40.6,0.4,percent
+2014,SCHOOL ENROLLMENT,High school (grades 9-12),20.3,0.3,percent
+2014,SCHOOL ENROLLMENT,College or graduate school,28.2,0.4,percent
+2014,EDUCATIONAL ATTAINMENT,Population 25 years and over,6661937.0,8478.0,number
+2014,EDUCATIONAL ATTAINMENT,Less than high school diploma,13.6,0.2,percent
+2014,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),26.6,0.3,percent
+2014,EDUCATIONAL ATTAINMENT,Some college or associate's degree,31.1,0.3,percent
+2014,EDUCATIONAL ATTAINMENT,Bachelor's degree,18.6,0.3,percent
+2014,EDUCATIONAL ATTAINMENT,Graduate or professional degree,10.1,0.2,percent
+2014,EDUCATIONAL ATTAINMENT,High school graduate or higher,86.4,0.2,percent
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9180380.0,13941.0,number
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.5,0.1,percent
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.5,0.1,percent
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,763584.0,13941.0,number
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,50.5,0.7,percent
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,49.5,0.7,percent
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,763584.0,13941.0,number
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,13.0,0.8,percent
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,38.0,1.1,percent
+2014,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,49.0,1.3,percent
+2014,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,763584.0,13941.0,number
+2014,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,9.9,0.5,percent
+2014,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,25.8,0.8,percent
+2014,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,6.4,0.8,percent
+2014,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.3,0.1,percent
+2014,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,55.3,1.0,percent
+2014,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.3,0.3,percent
+2014,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9342422.0,3276.0,number
+2014,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,88.8,0.2,percent
+2014,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,11.2,0.2,percent
+2014,EMPLOYMENT STATUS,Population 16 years and over,7900178.0,6904.0,number
+2014,EMPLOYMENT STATUS,Employed,56.3,0.3,percent
+2014,EMPLOYMENT STATUS,Unemployed,5.1,0.1,percent
+2014,OCCUPATION,Civilian employed population 16 years and over,4444989.0,19787.0,number
+2014,OCCUPATION,"Management, business, science, and arts occupations",36.1,0.4,percent
+2014,OCCUPATION,Service occupations,17.7,0.3,percent
+2014,OCCUPATION,Sales and office occupations,23.6,0.3,percent
+2014,OCCUPATION,"Natural resources, construction, and maintenance occupations",9.0,0.2,percent
+2014,OCCUPATION,"Production, transportation, and material moving occupations",13.5,0.3,percent
+2014,INDUSTRY,Civilian employed population 16 years and over,4444989.0,19787.0,number
+2014,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.3,0.1,percent
+2014,INDUSTRY,Construction,6.4,0.2,percent
+2014,INDUSTRY,Manufacturing,12.1,0.3,percent
+2014,INDUSTRY,Wholesale trade,2.7,0.1,percent
+2014,INDUSTRY,Retail trade,12.2,0.3,percent
+2014,INDUSTRY,"Transportation and warehousing, and utilities",4.4,0.2,percent
+2014,INDUSTRY,Information,1.9,0.1,percent
+2014,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",6.3,0.2,percent
+2014,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",10.3,0.3,percent
+2014,INDUSTRY,"Educational services, and health care and social assistance",23.1,0.3,percent
+2014,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",9.9,0.3,percent
+2014,INDUSTRY,Other services (except public administration),4.9,0.2,percent
+2014,INDUSTRY,Public administration,4.4,0.2,percent
+2014,HOUSING TENURE,Occupied housing units,3790620.0,14716.0,number
+2014,HOUSING TENURE,Owner-occupied housing units,64.2,0.4,percent
+2014,HOUSING TENURE,Renter-occupied housing units,35.8,0.4,percent
+2014,HOUSING TENURE,Average household size of owner-occupied unit,2.6,0.01,number
+2014,HOUSING TENURE,Average household size of renter-occupied unit,2.47,0.02,number
+2015,HOUSEHOLDS BY TYPE,Households,3843745.0,15042.0,number
+2015,HOUSEHOLDS BY TYPE,Family households,65.2,0.4,percent
+2015,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,27.5,0.3,percent
+2015,HOUSEHOLDS BY TYPE,Married-couple family,47.6,0.4,percent
+2015,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,18.2,0.3,percent
+2015,HOUSEHOLDS BY TYPE,Average household size,2.55,0.01,number
+2015,HOUSEHOLDS BY TYPE,Average family size,3.14,0.02,number
+2015,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2507958.0,17648.0,number
+2015,SCHOOL ENROLLMENT,"Nursery school, preschool",5.2,0.2,percent
+2015,SCHOOL ENROLLMENT,Kindergarten,5.1,0.3,percent
+2015,SCHOOL ENROLLMENT,Elementary school (grades 1-8),41.0,0.4,percent
+2015,SCHOOL ENROLLMENT,High school (grades 9-12),21.3,0.3,percent
+2015,SCHOOL ENROLLMENT,College or graduate school,27.4,0.4,percent
+2015,EDUCATIONAL ATTAINMENT,Population 25 years and over,6762644.0,8355.0,number
+2015,EDUCATIONAL ATTAINMENT,Less than high school diploma,13.4,0.2,percent
+2015,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),26.4,0.3,percent
+2015,EDUCATIONAL ATTAINMENT,Some college or associate's degree,30.7,0.3,percent
+2015,EDUCATIONAL ATTAINMENT,Bachelor's degree,18.9,0.2,percent
+2015,EDUCATIONAL ATTAINMENT,Graduate or professional degree,10.6,0.2,percent
+2015,EDUCATIONAL ATTAINMENT,High school graduate or higher,86.6,0.2,percent
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9248118.0,13171.0,number
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.5,0.1,percent
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.5,0.1,percent
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,794684.0,13171.0,number
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,51.2,0.8,percent
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,48.8,0.8,percent
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,794684.0,13171.0,number
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,17.0,1.1,percent
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,36.6,1.3,percent
+2015,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,46.3,1.2,percent
+2015,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,794515.0,13134.0,number
+2015,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,11.1,0.7,percent
+2015,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,26.4,0.7,percent
+2015,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,6.0,0.7,percent
+2015,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.2,0.1,percent
+2015,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,53.6,0.9,percent
+2015,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.6,0.3,percent
+2015,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9443944.0,3825.0,number
+2015,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,88.5,0.2,percent
+2015,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,11.5,0.2,percent
+2015,EMPLOYMENT STATUS,Population 16 years and over,8011388.0,6201.0,number
+2015,EMPLOYMENT STATUS,Employed,56.8,0.2,percent
+2015,EMPLOYMENT STATUS,Unemployed,4.2,0.2,percent
+2015,OCCUPATION,Civilian employed population 16 years and over,4550972.0,20292.0,number
+2015,OCCUPATION,"Management, business, science, and arts occupations",36.6,0.4,percent
+2015,OCCUPATION,Service occupations,17.1,0.3,percent
+2015,OCCUPATION,Sales and office occupations,23.0,0.4,percent
+2015,OCCUPATION,"Natural resources, construction, and maintenance occupations",9.8,0.3,percent
+2015,OCCUPATION,"Production, transportation, and material moving occupations",13.5,0.3,percent
+2015,INDUSTRY,Civilian employed population 16 years and over,4550972.0,20292.0,number
+2015,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.2,0.1,percent
+2015,INDUSTRY,Construction,7.2,0.2,percent
+2015,INDUSTRY,Manufacturing,12.5,0.3,percent
+2015,INDUSTRY,Wholesale trade,2.6,0.1,percent
+2015,INDUSTRY,Retail trade,11.8,0.3,percent
+2015,INDUSTRY,"Transportation and warehousing, and utilities",4.2,0.2,percent
+2015,INDUSTRY,Information,1.8,0.1,percent
+2015,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",6.3,0.2,percent
+2015,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",10.7,0.2,percent
+2015,INDUSTRY,"Educational services, and health care and social assistance",23.0,0.3,percent
+2015,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",9.5,0.2,percent
+2015,INDUSTRY,Other services (except public administration),4.7,0.2,percent
+2015,INDUSTRY,Public administration,4.3,0.2,percent
+2015,HOUSING TENURE,Occupied housing units,3843745.0,15042.0,number
+2015,HOUSING TENURE,Owner-occupied housing units,63.9,0.4,percent
+2015,HOUSING TENURE,Renter-occupied housing units,36.1,0.4,percent
+2015,HOUSING TENURE,Average household size of owner-occupied unit,2.59,0.01,number
+2015,HOUSING TENURE,Average household size of renter-occupied unit,2.48,0.02,number
+2016,HOUSEHOLDS BY TYPE,Households,3882423.0,16063.0,number
+2016,HOUSEHOLDS BY TYPE,Family households,65.5,0.4,percent
+2016,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,27.6,0.3,percent
+2016,HOUSEHOLDS BY TYPE,Married-couple family,48.0,0.4,percent
+2016,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,18.2,0.3,percent
+2016,HOUSEHOLDS BY TYPE,Average household size,2.55,0.01,number
+2016,HOUSEHOLDS BY TYPE,Average family size,3.14,0.02,number
+2016,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2523926.0,17330.0,number
+2016,SCHOOL ENROLLMENT,"Nursery school, preschool",5.3,0.2,percent
+2016,SCHOOL ENROLLMENT,Kindergarten,4.7,0.2,percent
+2016,SCHOOL ENROLLMENT,Elementary school (grades 1-8),41.2,0.3,percent
+2016,SCHOOL ENROLLMENT,High school (grades 9-12),21.6,0.3,percent
+2016,SCHOOL ENROLLMENT,College or graduate school,27.2,0.4,percent
+2016,EDUCATIONAL ATTAINMENT,Population 25 years and over,6877185.0,7537.0,number
+2016,EDUCATIONAL ATTAINMENT,Less than high school diploma,12.7,0.2,percent
+2016,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),25.8,0.3,percent
+2016,EDUCATIONAL ATTAINMENT,Some college or associate's degree,31.1,0.3,percent
+2016,EDUCATIONAL ATTAINMENT,Bachelor's degree,19.6,0.3,percent
+2016,EDUCATIONAL ATTAINMENT,Graduate or professional degree,10.8,0.2,percent
+2016,EDUCATIONAL ATTAINMENT,High school graduate or higher,87.3,0.2,percent
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9357150.0,14228.0,number
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.4,0.1,percent
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.6,0.1,percent
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,789638.0,14228.0,number
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,50.6,0.7,percent
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,49.4,0.7,percent
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,789638.0,14228.0,number
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,20.7,1.2,percent
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,31.8,1.3,percent
+2016,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,47.6,1.1,percent
+2016,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,789638.0,14228.0,number
+2016,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,10.1,0.6,percent
+2016,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,27.9,0.8,percent
+2016,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,6.8,0.8,percent
+2016,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.4,0.1,percent
+2016,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,52.5,0.9,percent
+2016,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.3,0.3,percent
+2016,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9552195.0,4096.0,number
+2016,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,88.5,0.2,percent
+2016,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,11.5,0.2,percent
+2016,EMPLOYMENT STATUS,Population 16 years and over,8115833.0,6864.0,number
+2016,EMPLOYMENT STATUS,Employed,57.2,0.3,percent
+2016,EMPLOYMENT STATUS,Unemployed,3.8,0.1,percent
+2016,OCCUPATION,Civilian employed population 16 years and over,4646249.0,20832.0,number
+2016,OCCUPATION,"Management, business, science, and arts occupations",37.1,0.4,percent
+2016,OCCUPATION,Service occupations,17.4,0.3,percent
+2016,OCCUPATION,Sales and office occupations,23.0,0.3,percent
+2016,OCCUPATION,"Natural resources, construction, and maintenance occupations",9.1,0.2,percent
+2016,OCCUPATION,"Production, transportation, and material moving occupations",13.4,0.3,percent
+2016,INDUSTRY,Civilian employed population 16 years and over,4646249.0,20832.0,number
+2016,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.4,0.1,percent
+2016,INDUSTRY,Construction,6.6,0.2,percent
+2016,INDUSTRY,Manufacturing,12.2,0.3,percent
+2016,INDUSTRY,Wholesale trade,2.6,0.1,percent
+2016,INDUSTRY,Retail trade,12.0,0.2,percent
+2016,INDUSTRY,"Transportation and warehousing, and utilities",4.5,0.2,percent
+2016,INDUSTRY,Information,1.8,0.1,percent
+2016,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",6.5,0.2,percent
+2016,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",10.3,0.2,percent
+2016,INDUSTRY,"Educational services, and health care and social assistance",23.0,0.4,percent
+2016,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",9.8,0.2,percent
+2016,INDUSTRY,Other services (except public administration),5.1,0.2,percent
+2016,INDUSTRY,Public administration,4.2,0.2,percent
+2016,HOUSING TENURE,Occupied housing units,3882423.0,16063.0,number
+2016,HOUSING TENURE,Owner-occupied housing units,64.2,0.3,percent
+2016,HOUSING TENURE,Renter-occupied housing units,35.8,0.3,percent
+2016,HOUSING TENURE,Average household size of owner-occupied unit,2.58,0.01,number
+2016,HOUSING TENURE,Average household size of renter-occupied unit,2.48,0.02,number
+2017,HOUSEHOLDS BY TYPE,Households,3955069.0,14774.0,number
+2017,HOUSEHOLDS BY TYPE,Family households,65.5,0.4,percent
+2017,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,27.1,0.3,percent
+2017,HOUSEHOLDS BY TYPE,Married-couple family,48.2,0.4,percent
+2017,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,17.9,0.3,percent
+2017,HOUSEHOLDS BY TYPE,Average household size,2.53,0.01,number
+2017,HOUSEHOLDS BY TYPE,Average family size,3.12,0.02,number
+2017,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2521781.0,16345.0,number
+2017,SCHOOL ENROLLMENT,"Nursery school, preschool",5.2,0.2,percent
+2017,SCHOOL ENROLLMENT,Kindergarten,4.9,0.2,percent
+2017,SCHOOL ENROLLMENT,Elementary school (grades 1-8),40.9,0.5,percent
+2017,SCHOOL ENROLLMENT,High school (grades 9-12),22.0,0.3,percent
+2017,SCHOOL ENROLLMENT,College or graduate school,26.9,0.5,percent
+2017,EDUCATIONAL ATTAINMENT,Population 25 years and over,6991185.0,8361.0,number
+2017,EDUCATIONAL ATTAINMENT,Less than high school diploma,12.2,0.3,percent
+2017,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),25.8,0.3,percent
+2017,EDUCATIONAL ATTAINMENT,Some college or associate's degree,30.7,0.3,percent
+2017,EDUCATIONAL ATTAINMENT,Bachelor's degree,20.1,0.3,percent
+2017,EDUCATIONAL ATTAINMENT,Graduate or professional degree,11.2,0.2,percent
+2017,EDUCATIONAL ATTAINMENT,High school graduate or higher,87.8,0.3,percent
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9444003.0,17576.0,number
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.6,0.1,percent
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.4,0.1,percent
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,829416.0,17576.0,number
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,49.2,0.8,percent
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,50.8,0.8,percent
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,829416.0,17576.0,number
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,23.4,1.2,percent
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,31.8,1.3,percent
+2017,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,44.8,1.2,percent
+2017,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,829416.0,17576.0,number
+2017,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,10.8,0.7,percent
+2017,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,27.6,0.8,percent
+2017,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,7.5,0.8,percent
+2017,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.4,0.1,percent
+2017,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,51.0,1.0,percent
+2017,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.7,0.5,percent
+2017,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9672238.0,3291.0,number
+2017,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,88.2,0.2,percent
+2017,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,11.8,0.2,percent
+2017,EMPLOYMENT STATUS,Population 16 years and over,8248651.0,6068.0,number
+2017,EMPLOYMENT STATUS,Employed,58.0,0.3,percent
+2017,EMPLOYMENT STATUS,Unemployed,3.2,0.1,percent
+2017,OCCUPATION,Civilian employed population 16 years and over,4783062.0,24982.0,number
+2017,OCCUPATION,"Management, business, science, and arts occupations",37.6,0.4,percent
+2017,OCCUPATION,Service occupations,17.5,0.3,percent
+2017,OCCUPATION,Sales and office occupations,22.3,0.3,percent
+2017,OCCUPATION,"Natural resources, construction, and maintenance occupations",9.3,0.2,percent
+2017,OCCUPATION,"Production, transportation, and material moving occupations",13.4,0.3,percent
+2017,INDUSTRY,Civilian employed population 16 years and over,4783062.0,24982.0,number
+2017,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.2,0.1,percent
+2017,INDUSTRY,Construction,6.9,0.2,percent
+2017,INDUSTRY,Manufacturing,12.8,0.3,percent
+2017,INDUSTRY,Wholesale trade,2.4,0.1,percent
+2017,INDUSTRY,Retail trade,11.6,0.3,percent
+2017,INDUSTRY,"Transportation and warehousing, and utilities",4.5,0.2,percent
+2017,INDUSTRY,Information,1.6,0.1,percent
+2017,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",6.5,0.2,percent
+2017,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",11.0,0.2,percent
+2017,INDUSTRY,"Educational services, and health care and social assistance",22.7,0.3,percent
+2017,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",9.7,0.3,percent
+2017,INDUSTRY,Other services (except public administration),5.0,0.2,percent
+2017,INDUSTRY,Public administration,4.1,0.2,percent
+2017,HOUSING TENURE,Occupied housing units,3955069.0,14774.0,number
+2017,HOUSING TENURE,Owner-occupied housing units,65.4,0.4,percent
+2017,HOUSING TENURE,Renter-occupied housing units,34.6,0.4,percent
+2017,HOUSING TENURE,Average household size of owner-occupied unit,2.58,0.01,number
+2017,HOUSING TENURE,Average household size of renter-occupied unit,2.43,0.02,number
+2018,HOUSEHOLDS BY TYPE,Households,4011462.0,16617.0,number
+2018,HOUSEHOLDS BY TYPE,Family households,65.4,0.4,percent
+2018,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,26.6,0.4,percent
+2018,HOUSEHOLDS BY TYPE,Married-couple family,47.9,0.5,percent
+2018,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,17.6,0.3,percent
+2018,HOUSEHOLDS BY TYPE,Average household size,2.52,0.01,number
+2018,HOUSEHOLDS BY TYPE,Average family size,3.1,0.02,number
+2018,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2520040.0,19257.0,number
+2018,SCHOOL ENROLLMENT,"Nursery school, preschool",5.7,0.2,percent
+2018,SCHOOL ENROLLMENT,Kindergarten,5.1,0.2,percent
+2018,SCHOOL ENROLLMENT,Elementary school (grades 1-8),40.7,0.5,percent
+2018,SCHOOL ENROLLMENT,High school (grades 9-12),21.4,0.3,percent
+2018,SCHOOL ENROLLMENT,College or graduate school,27.1,0.5,percent
+2018,EDUCATIONAL ATTAINMENT,Population 25 years and over,7102144.0,8585.0,number
+2018,EDUCATIONAL ATTAINMENT,Less than high school diploma,11.8,0.2,percent
+2018,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),25.4,0.3,percent
+2018,EDUCATIONAL ATTAINMENT,Some college or associate's degree,30.9,0.3,percent
+2018,EDUCATIONAL ATTAINMENT,Bachelor's degree,20.5,0.3,percent
+2018,EDUCATIONAL ATTAINMENT,Graduate or professional degree,11.4,0.2,percent
+2018,EDUCATIONAL ATTAINMENT,High school graduate or higher,88.2,0.2,percent
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9559443.0,16876.0,number
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.5,0.1,percent
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.5,0.1,percent
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,824177.0,16876.0,number
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,50.2,0.7,percent
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,49.8,0.7,percent
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,824177.0,16876.0,number
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,26.0,1.4,percent
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,29.8,1.3,percent
+2018,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,44.2,1.3,percent
+2018,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,824177.0,16876.0,number
+2018,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,10.3,0.9,percent
+2018,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,28.5,0.7,percent
+2018,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,7.0,0.8,percent
+2018,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.6,0.2,percent
+2018,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,51.4,1.0,percent
+2018,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.3,0.3,percent
+2018,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9786428.0,4242.0,number
+2018,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,88.0,0.2,percent
+2018,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,12.0,0.2,percent
+2018,EMPLOYMENT STATUS,Population 16 years and over,8352567.0,6453.0,number
+2018,EMPLOYMENT STATUS,Employed,58.3,0.3,percent
+2018,EMPLOYMENT STATUS,Unemployed,3.1,0.1,percent
+2018,OCCUPATION,Civilian employed population 16 years and over,4870838.0,24880.0,number
+2018,OCCUPATION,"Management, business, science, and arts occupations",38.4,0.4,percent
+2018,OCCUPATION,Service occupations,17.4,0.3,percent
+2018,OCCUPATION,Sales and office occupations,20.5,0.3,percent
+2018,OCCUPATION,"Natural resources, construction, and maintenance occupations",9.0,0.2,percent
+2018,OCCUPATION,"Production, transportation, and material moving occupations",14.7,0.3,percent
+2018,INDUSTRY,Civilian employed population 16 years and over,4870838.0,24880.0,number
+2018,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.4,0.1,percent
+2018,INDUSTRY,Construction,6.9,0.2,percent
+2018,INDUSTRY,Manufacturing,12.3,0.3,percent
+2018,INDUSTRY,Wholesale trade,2.3,0.1,percent
+2018,INDUSTRY,Retail trade,11.4,0.3,percent
+2018,INDUSTRY,"Transportation and warehousing, and utilities",4.7,0.2,percent
+2018,INDUSTRY,Information,1.7,0.1,percent
+2018,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",6.4,0.2,percent
+2018,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",11.1,0.3,percent
+2018,INDUSTRY,"Educational services, and health care and social assistance",22.6,0.3,percent
+2018,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",9.8,0.3,percent
+2018,INDUSTRY,Other services (except public administration),5.1,0.2,percent
+2018,INDUSTRY,Public administration,4.3,0.2,percent
+2018,HOUSING TENURE,Occupied housing units,4011462.0,16617.0,number
+2018,HOUSING TENURE,Owner-occupied housing units,65.1,0.4,percent
+2018,HOUSING TENURE,Renter-occupied housing units,34.9,0.4,percent
+2018,HOUSING TENURE,Average household size of owner-occupied unit,2.58,0.01,number
+2018,HOUSING TENURE,Average household size of renter-occupied unit,2.4,0.02,number
+2019,HOUSEHOLDS BY TYPE,Households,4046348.0,15467.0,number
+2019,HOUSEHOLDS BY TYPE,Family households,65.0,0.5,percent
+2019,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,26.5,0.4,percent
+2019,HOUSEHOLDS BY TYPE,Married-couple family,47.6,0.5,percent
+2019,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,17.3,0.3,percent
+2019,HOUSEHOLDS BY TYPE,Average household size,2.52,0.01,number
+2019,HOUSEHOLDS BY TYPE,Average family size,3.11,0.02,number
+2019,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2556961.0,17528.0,number
+2019,SCHOOL ENROLLMENT,"Nursery school, preschool",6.0,0.3,percent
+2019,SCHOOL ENROLLMENT,Kindergarten,4.7,0.3,percent
+2019,SCHOOL ENROLLMENT,Elementary school (grades 1-8),40.6,0.5,percent
+2019,SCHOOL ENROLLMENT,High school (grades 9-12),21.1,0.3,percent
+2019,SCHOOL ENROLLMENT,College or graduate school,27.6,0.4,percent
+2019,EDUCATIONAL ATTAINMENT,Population 25 years and over,7187077.0,8518.0,number
+2019,EDUCATIONAL ATTAINMENT,Less than high school diploma,11.4,0.3,percent
+2019,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),25.6,0.3,percent
+2019,EDUCATIONAL ATTAINMENT,Some college or associate's degree,30.7,0.3,percent
+2019,EDUCATIONAL ATTAINMENT,Bachelor's degree,20.5,0.3,percent
+2019,EDUCATIONAL ATTAINMENT,Graduate or professional degree,11.8,0.2,percent
+2019,EDUCATIONAL ATTAINMENT,High school graduate or higher,88.6,0.3,percent
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9603453.0,20561.0,number
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.5,0.1,percent
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.5,0.1,percent
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,884631.0,20561.0,number
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,49.3,0.7,percent
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,50.7,0.7,percent
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,884631.0,20561.0,number
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,29.3,1.4,percent
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,30.3,1.1,percent
+2019,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,40.4,1.3,percent
+2019,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,884631.0,20561.0,number
+2019,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,11.5,0.8,percent
+2019,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,27.7,0.8,percent
+2019,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,9.1,1.0,percent
+2019,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.3,0.1,percent
+2019,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,49.4,0.9,percent
+2019,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,1.9,0.2,percent
+2019,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9891501.0,4787.0,number
+2019,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,87.7,0.2,percent
+2019,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,12.3,0.2,percent
+2019,EMPLOYMENT STATUS,Population 16 years and over,8457219.0,7206.0,number
+2019,EMPLOYMENT STATUS,Employed,58.4,0.3,percent
+2019,EMPLOYMENT STATUS,Unemployed,2.8,0.1,percent
+2019,OCCUPATION,Civilian employed population 16 years and over,4937837.0,21707.0,number
+2019,OCCUPATION,"Management, business, science, and arts occupations",39.3,0.5,percent
+2019,OCCUPATION,Service occupations,16.9,0.3,percent
+2019,OCCUPATION,Sales and office occupations,20.1,0.3,percent
+2019,OCCUPATION,"Natural resources, construction, and maintenance occupations",9.5,0.3,percent
+2019,OCCUPATION,"Production, transportation, and material moving occupations",14.2,0.3,percent
+2019,INDUSTRY,Civilian employed population 16 years and over,4937837.0,21707.0,number
+2019,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.1,0.1,percent
+2019,INDUSTRY,Construction,7.7,0.3,percent
+2019,INDUSTRY,Manufacturing,11.8,0.3,percent
+2019,INDUSTRY,Wholesale trade,2.5,0.1,percent
+2019,INDUSTRY,Retail trade,11.1,0.3,percent
+2019,INDUSTRY,"Transportation and warehousing, and utilities",5.1,0.2,percent
+2019,INDUSTRY,Information,1.6,0.1,percent
+2019,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",6.4,0.2,percent
+2019,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",11.2,0.3,percent
+2019,INDUSTRY,"Educational services, and health care and social assistance",22.8,0.4,percent
+2019,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",10.0,0.3,percent
+2019,INDUSTRY,Other services (except public administration),4.8,0.2,percent
+2019,INDUSTRY,Public administration,3.9,0.1,percent
+2019,HOUSING TENURE,Occupied housing units,4046348.0,15467.0,number
+2019,HOUSING TENURE,Owner-occupied housing units,65.3,0.4,percent
+2019,HOUSING TENURE,Renter-occupied housing units,34.7,0.4,percent
+2019,HOUSING TENURE,Average household size of owner-occupied unit,2.59,0.01,number
+2019,HOUSING TENURE,Average household size of renter-occupied unit,2.4,0.03,number
+2021,HOUSEHOLDS BY TYPE,Households,4179632.0,15192.0,number
+2021,HOUSEHOLDS BY TYPE,Family households,64.3,0.4,percent
+2021,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,25.4,0.4,percent
+2021,HOUSEHOLDS BY TYPE,Married-couple family,47.3,0.4,percent
+2021,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,17.0,0.3,percent
+2021,HOUSEHOLDS BY TYPE,Average household size,2.46,0.01,number
+2021,HOUSEHOLDS BY TYPE,Average family size,3.07,0.02,number
+2021,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2522354.0,17725.0,number
+2021,SCHOOL ENROLLMENT,"Nursery school, preschool",4.9,0.3,percent
+2021,SCHOOL ENROLLMENT,Kindergarten,5.2,0.3,percent
+2021,SCHOOL ENROLLMENT,Elementary school (grades 1-8),41.2,0.5,percent
+2021,SCHOOL ENROLLMENT,High school (grades 9-12),21.1,0.4,percent
+2021,SCHOOL ENROLLMENT,College or graduate school,27.6,0.5,percent
+2021,EDUCATIONAL ATTAINMENT,Population 25 years and over,7245632.0,8463.0,number
+2021,EDUCATIONAL ATTAINMENT,Less than high school diploma,10.3,0.2,percent
+2021,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),24.9,0.3,percent
+2021,EDUCATIONAL ATTAINMENT,Some college or associate's degree,29.9,0.3,percent
+2021,EDUCATIONAL ATTAINMENT,Bachelor's degree,21.7,0.3,percent
+2021,EDUCATIONAL ATTAINMENT,Graduate or professional degree,13.2,0.2,percent
+2021,EDUCATIONAL ATTAINMENT,High school graduate or higher,89.7,0.2,percent
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9681376.0,17380.0,number
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.7,0.1,percent
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.3,0.1,percent
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,869786.0,17380.0,number
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,49.9,0.7,percent
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,50.1,0.7,percent
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,869786.0,17380.0,number
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,32.2,1.3,percent
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,29.2,1.2,percent
+2021,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,38.6,1.3,percent
+2021,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,869786.0,17380.0,number
+2021,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,10.7,0.7,percent
+2021,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,28.4,0.8,percent
+2021,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,8.1,0.9,percent
+2021,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.4,0.1,percent
+2021,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,50.6,1.1,percent
+2021,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.0,0.3,percent
+2021,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,9968361.0,4795.0,number
+2021,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,87.6,0.2,percent
+2021,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,12.4,0.2,percent
+2021,EMPLOYMENT STATUS,Population 16 years and over,8524268.0,7507.0,number
+2021,EMPLOYMENT STATUS,Employed,57.4,0.3,percent
+2021,EMPLOYMENT STATUS,Unemployed,3.5,0.1,percent
+2021,OCCUPATION,Civilian employed population 16 years and over,4889866.0,23159.0,number
+2021,OCCUPATION,"Management, business, science, and arts occupations",42.1,0.5,percent
+2021,OCCUPATION,Service occupations,14.9,0.3,percent
+2021,OCCUPATION,Sales and office occupations,20.0,0.4,percent
+2021,OCCUPATION,"Natural resources, construction, and maintenance occupations",8.9,0.3,percent
+2021,OCCUPATION,"Production, transportation, and material moving occupations",14.1,0.3,percent
+2021,INDUSTRY,Civilian employed population 16 years and over,4889866.0,23159.0,number
+2021,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.1,0.1,percent
+2021,INDUSTRY,Construction,7.5,0.2,percent
+2021,INDUSTRY,Manufacturing,11.9,0.3,percent
+2021,INDUSTRY,Wholesale trade,2.2,0.1,percent
+2021,INDUSTRY,Retail trade,11.4,0.3,percent
+2021,INDUSTRY,"Transportation and warehousing, and utilities",5.5,0.2,percent
+2021,INDUSTRY,Information,1.5,0.1,percent
+2021,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",7.3,0.2,percent
+2021,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",12.0,0.3,percent
+2021,INDUSTRY,"Educational services, and health care and social assistance",22.7,0.4,percent
+2021,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",8.1,0.2,percent
+2021,INDUSTRY,Other services (except public administration),4.7,0.2,percent
+2021,INDUSTRY,Public administration,4.2,0.2,percent
+2021,HOUSING TENURE,Occupied housing units,4179632.0,15192.0,number
+2021,HOUSING TENURE,Owner-occupied housing units,66.9,0.4,percent
+2021,HOUSING TENURE,Renter-occupied housing units,33.1,0.4,percent
+2021,HOUSING TENURE,Average household size of owner-occupied unit,2.55,0.01,number
+2021,HOUSING TENURE,Average household size of renter-occupied unit,2.28,0.02,number
+2022,HOUSEHOLDS BY TYPE,Households,4299266.0,15150.0,number
+2022,HOUSEHOLDS BY TYPE,Family households,64.8,0.4,percent
+2022,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,25.9,0.3,percent
+2022,HOUSEHOLDS BY TYPE,Married-couple family,47.9,0.4,percent
+2022,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,17.3,0.3,percent
+2022,HOUSEHOLDS BY TYPE,Average household size,2.42,0.01,number
+2022,HOUSEHOLDS BY TYPE,Average family size,3.0,0.02,number
+2022,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2483789.0,17736.0,number
+2022,SCHOOL ENROLLMENT,"Nursery school, preschool",5.3,0.3,percent
+2022,SCHOOL ENROLLMENT,Kindergarten,5.0,0.2,percent
+2022,SCHOOL ENROLLMENT,Elementary school (grades 1-8),41.1,0.4,percent
+2022,SCHOOL ENROLLMENT,High school (grades 9-12),22.0,0.4,percent
+2022,SCHOOL ENROLLMENT,College or graduate school,26.6,0.4,percent
+2022,EDUCATIONAL ATTAINMENT,Population 25 years and over,7372120.0,8768.0,number
+2022,EDUCATIONAL ATTAINMENT,Less than high school diploma,9.8,0.2,percent
+2022,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),24.9,0.3,percent
+2022,EDUCATIONAL ATTAINMENT,Some college or associate's degree,29.4,0.3,percent
+2022,EDUCATIONAL ATTAINMENT,Bachelor's degree,22.8,0.3,percent
+2022,EDUCATIONAL ATTAINMENT,Graduate or professional degree,13.2,0.2,percent
+2022,EDUCATIONAL ATTAINMENT,High school graduate or higher,90.2,0.2,percent
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9782186.0,18841.0,number
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.8,0.1,percent
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.2,0.1,percent
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,916787.0,18841.0,number
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,49.5,0.7,percent
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,50.5,0.7,percent
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,916787.0,18841.0,number
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,35.9,1.5,percent
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,26.6,1.2,percent
+2022,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,37.6,1.2,percent
+2022,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,916787.0,18841.0,number
+2022,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,12.0,0.7,percent
+2022,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,28.0,0.8,percent
+2022,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,8.3,0.9,percent
+2022,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.4,0.1,percent
+2022,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,49.1,1.1,percent
+2022,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.2,0.3,percent
+2022,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,10114481.0,3748.0,number
+2022,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,87.3,0.2,percent
+2022,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,12.7,0.2,percent
+2022,EMPLOYMENT STATUS,Population 16 years and over,8671939.0,6831.0,number
+2022,EMPLOYMENT STATUS,Employed,59.2,0.3,percent
+2022,EMPLOYMENT STATUS,Unemployed,2.3,0.1,percent
+2022,OCCUPATION,Civilian employed population 16 years and over,5135307.0,25200.0,number
+2022,OCCUPATION,"Management, business, science, and arts occupations",42.0,0.4,percent
+2022,OCCUPATION,Service occupations,15.3,0.3,percent
+2022,OCCUPATION,Sales and office occupations,19.9,0.3,percent
+2022,OCCUPATION,"Natural resources, construction, and maintenance occupations",8.7,0.2,percent
+2022,OCCUPATION,"Production, transportation, and material moving occupations",14.1,0.3,percent
+2022,INDUSTRY,Civilian employed population 16 years and over,5135307.0,25200.0,number
+2022,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.1,0.1,percent
+2022,INDUSTRY,Construction,7.2,0.2,percent
+2022,INDUSTRY,Manufacturing,11.7,0.3,percent
+2022,INDUSTRY,Wholesale trade,2.0,0.1,percent
+2022,INDUSTRY,Retail trade,11.3,0.3,percent
+2022,INDUSTRY,"Transportation and warehousing, and utilities",5.5,0.2,percent
+2022,INDUSTRY,Information,1.6,0.1,percent
+2022,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",7.2,0.2,percent
+2022,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",12.9,0.3,percent
+2022,INDUSTRY,"Educational services, and health care and social assistance",22.2,0.3,percent
+2022,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",8.3,0.3,percent
+2022,INDUSTRY,Other services (except public administration),4.9,0.2,percent
+2022,INDUSTRY,Public administration,4.1,0.2,percent
+2022,HOUSING TENURE,Occupied housing units,4299266.0,15150.0,number
+2022,HOUSING TENURE,Owner-occupied housing units,66.7,0.4,percent
+2022,HOUSING TENURE,Renter-occupied housing units,33.3,0.4,percent
+2022,HOUSING TENURE,Average household size of owner-occupied unit,2.53,0.01,number
+2022,HOUSING TENURE,Average household size of renter-occupied unit,2.2,0.02,number
+2023,HOUSEHOLDS BY TYPE,Households,4392669.0,15675.0,number
+2023,HOUSEHOLDS BY TYPE,Family households,64.3,0.4,percent
+2023,HOUSEHOLDS BY TYPE,Family households: With own children under 18 years,25.3,0.3,percent
+2023,HOUSEHOLDS BY TYPE,Married-couple family,47.4,0.4,percent
+2023,HOUSEHOLDS BY TYPE,Married-couple family: With own children under 18 years,17.1,0.2,percent
+2023,HOUSEHOLDS BY TYPE,Average household size,2.4,0.01,number
+2023,HOUSEHOLDS BY TYPE,Average family size,2.98,0.02,number
+2023,SCHOOL ENROLLMENT,Population 3 years and over enrolled in school,2537953.0,16952.0,number
+2023,SCHOOL ENROLLMENT,"Nursery school, preschool",5.5,0.3,percent
+2023,SCHOOL ENROLLMENT,Kindergarten,4.7,0.3,percent
+2023,SCHOOL ENROLLMENT,Elementary school (grades 1-8),40.8,0.4,percent
+2023,SCHOOL ENROLLMENT,High school (grades 9-12),21.8,0.4,percent
+2023,SCHOOL ENROLLMENT,College or graduate school,27.2,0.4,percent
+2023,EDUCATIONAL ATTAINMENT,Population 25 years and over,7487552.0,8436.0,number
+2023,EDUCATIONAL ATTAINMENT,Less than high school diploma,9.4,0.2,percent
+2023,EDUCATIONAL ATTAINMENT,High school graduate (includes equivalency),24.5,0.3,percent
+2023,EDUCATIONAL ATTAINMENT,Some college or associate's degree,29.3,0.4,percent
+2023,EDUCATIONAL ATTAINMENT,Bachelor's degree,23.0,0.3,percent
+2023,EDUCATIONAL ATTAINMENT,Graduate or professional degree,13.8,0.3,percent
+2023,EDUCATIONAL ATTAINMENT,High school graduate or higher,90.6,0.2,percent
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native,9840364.0,22367.0,number
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Male,48.9,0.1,percent
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Native: Female,51.1,0.1,percent
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born,995127.0,22367.0,number
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Male,50.4,0.7,percent
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Foreign born: Female,49.6,0.7,percent
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Population born outside the United States,1159253.0,20632.0,number
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2010 or later,38.6,1.2,percent
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered 2000 to 2009,23.6,0.9,percent
+2023,"PLACE OF BIRTH, CITIZENSHIP STATUS AND YEAR OF ENTRY",Entered before 2000,37.8,0.9,percent
+2023,WORLD REGION OF BIRTH OF FOREIGN BORN,Foreign born population excluding population born at sea,995127.0,22367.0,number
+2023,WORLD REGION OF BIRTH OF FOREIGN BORN,Europe,10.4,0.7,percent
+2023,WORLD REGION OF BIRTH OF FOREIGN BORN,Asia,26.5,0.7,percent
+2023,WORLD REGION OF BIRTH OF FOREIGN BORN,Africa,8.6,0.9,percent
+2023,WORLD REGION OF BIRTH OF FOREIGN BORN,Oceania,0.3,0.1,percent
+2023,WORLD REGION OF BIRTH OF FOREIGN BORN,Latin America,52.2,1.1,percent
+2023,WORLD REGION OF BIRTH OF FOREIGN BORN,Northern America,2.0,0.3,percent
+2023,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Population 5 years and over,10240752.0,4846.0,number
+2023,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,English only,86.2,0.3,percent
+2023,LANGUAGE SPOKEN AT HOME AND ABILITY TO SPEAK ENGLISH,Language other than English,13.8,0.3,percent
+2023,EMPLOYMENT STATUS,Population 16 years and over,8792430.0,7482.0,number
+2023,EMPLOYMENT STATUS,Employed,59.5,0.3,percent
+2023,EMPLOYMENT STATUS,Unemployed,2.5,0.1,percent
+2023,OCCUPATION,Civilian employed population 16 years and over,5230146.0,24919.0,number
+2023,OCCUPATION,"Management, business, science, and arts occupations",43.6,0.4,percent
+2023,OCCUPATION,Service occupations,15.4,0.3,percent
+2023,OCCUPATION,Sales and office occupations,18.8,0.4,percent
+2023,OCCUPATION,"Natural resources, construction, and maintenance occupations",8.6,0.2,percent
+2023,OCCUPATION,"Production, transportation, and material moving occupations",13.6,0.3,percent
+2023,INDUSTRY,Civilian employed population 16 years and over,5230146.0,24919.0,number
+2023,INDUSTRY,"Agriculture, forestry, fishing and hunting, and mining",1.0,0.1,percent
+2023,INDUSTRY,Construction,7.3,0.2,percent
+2023,INDUSTRY,Manufacturing,11.7,0.3,percent
+2023,INDUSTRY,Wholesale trade,1.9,0.1,percent
+2023,INDUSTRY,Retail trade,10.9,0.3,percent
+2023,INDUSTRY,"Transportation and warehousing, and utilities",5.4,0.2,percent
+2023,INDUSTRY,Information,1.5,0.1,percent
+2023,INDUSTRY,"Finance and insurance, and real estate and rental and leasing",7.2,0.2,percent
+2023,INDUSTRY,"Professional, scientific, and management, and administrative and waste management services",13.0,0.4,percent
+2023,INDUSTRY,"Educational services, and health care and social assistance",22.5,0.3,percent
+2023,INDUSTRY,"Arts, entertainment, and recreation, and accommodation and food services",8.7,0.3,percent
+2023,INDUSTRY,Other services (except public administration),5.0,0.2,percent
+2023,INDUSTRY,Public administration,4.1,0.2,percent
+2023,HOUSING TENURE,Occupied housing units,4392669.0,15675.0,number
+2023,HOUSING TENURE,Owner-occupied housing units,66.3,0.4,percent
+2023,HOUSING TENURE,Renter-occupied housing units,33.7,0.4,percent
+2023,HOUSING TENURE,Average household size of owner-occupied unit,2.51,0.01,number
+2023,HOUSING TENURE,Average household size of renter-occupied unit,2.19,0.02,number
